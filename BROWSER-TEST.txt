@@ -1,0 +1,1 @@
+V11: Interactive browser and real model inference not tested in this environment. Automated tests verify pure request validation, output parsing, catalog, utility functions, and UI wiring only.

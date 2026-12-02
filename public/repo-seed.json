@@ -1,0 +1,1970 @@
+[
+  {
+    "name": "CorentinTh/it-tools",
+    "category": "Utilities",
+    "description": "Browser utilities",
+    "demo": "https://it-tools.tech/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "yurukusa/dev-toolkit",
+    "category": "Utilities",
+    "description": "Standalone browser toolkit",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "mingrammer/devtoolkit",
+    "category": "Utilities",
+    "description": "Developer utility collection",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "ResourceChest/dev-tools-no-signup",
+    "category": "Utilities",
+    "description": "Curated no-signup tools",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "sangmin7648/awesome-free-online-debugging-tools",
+    "category": "Utilities",
+    "description": "Debugging resources",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "prettier/prettier",
+    "category": "Utilities",
+    "description": "Code formatter",
+    "demo": "https://prettier.io/playground/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "jqlang/jq",
+    "category": "Utilities",
+    "description": "JSON query processor",
+    "demo": "https://play.jqlang.org/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "hoppscotch/hoppscotch",
+    "category": "Utilities",
+    "description": "API development workspace",
+    "demo": "https://hoppscotch.io/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "sindresorhus/awesome",
+    "category": "Utilities",
+    "description": "Curated developer resources",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "dailydotdev/awesome-developer-essentials",
+    "category": "Utilities",
+    "description": "Developer resources",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "facebook/react",
+    "category": "Frontend",
+    "description": "UI library",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "vuejs/core",
+    "category": "Frontend",
+    "description": "UI framework",
+    "demo": "https://play.vuejs.org/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "sveltejs/svelte",
+    "category": "Frontend",
+    "description": "UI framework",
+    "demo": "https://svelte.dev/playground",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "angular/angular",
+    "category": "Frontend",
+    "description": "Web framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "twbs/bootstrap",
+    "category": "Frontend",
+    "description": "CSS framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "tailwindlabs/tailwindcss",
+    "category": "Frontend",
+    "description": "Utility CSS framework",
+    "demo": "https://play.tailwindcss.com/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "alpinejs/alpine",
+    "category": "Frontend",
+    "description": "Lightweight UI framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "preactjs/preact",
+    "category": "Frontend",
+    "description": "UI library",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "solidjs/solid",
+    "category": "Frontend",
+    "description": "Reactive UI library",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "lit/lit",
+    "category": "Frontend",
+    "description": "Web components",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "expressjs/express",
+    "category": "Backend",
+    "description": "Node HTTP framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "fastapi/fastapi",
+    "category": "Backend",
+    "description": "Python API framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "pallets/flask",
+    "category": "Backend",
+    "description": "Python web framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "django/django",
+    "category": "Backend",
+    "description": "Python web framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "nestjs/nest",
+    "category": "Backend",
+    "description": "Node backend framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "honojs/hono",
+    "category": "Backend",
+    "description": "Web framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "koa/koa",
+    "category": "Backend",
+    "description": "Node web framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "supabase/supabase",
+    "category": "Database",
+    "description": "Database platform",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "duckdb/duckdb",
+    "category": "Database",
+    "description": "Analytical database",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "sqlite/sqlite",
+    "category": "Database",
+    "description": "Embedded database",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "prisma/prisma",
+    "category": "Database",
+    "description": "Database ORM",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "drizzle-team/drizzle-orm",
+    "category": "Database",
+    "description": "SQL ORM",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "pocketbase/pocketbase",
+    "category": "Database",
+    "description": "Backend database toolkit",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "excalidraw/excalidraw",
+    "category": "Design",
+    "description": "Diagram and whiteboard",
+    "demo": "https://excalidraw.com/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "jgraph/drawio",
+    "category": "Design",
+    "description": "Diagram editor",
+    "demo": "https://app.diagrams.net/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "mermaid-js/mermaid",
+    "category": "Design",
+    "description": "Text diagrams",
+    "demo": "https://mermaid.live/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "lucide-icons/lucide",
+    "category": "Design",
+    "description": "Icon library",
+    "demo": "https://lucide.dev/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "tabler/tabler-icons",
+    "category": "Design",
+    "description": "Icon library",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "penpot/penpot",
+    "category": "Design",
+    "description": "Design platform",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "vitest-dev/vitest",
+    "category": "Testing",
+    "description": "Unit testing",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "jestjs/jest",
+    "category": "Testing",
+    "description": "JavaScript testing",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "microsoft/playwright",
+    "category": "Testing",
+    "description": "Browser testing",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "pytest-dev/pytest",
+    "category": "Testing",
+    "description": "Python testing",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "testing-library/react-testing-library",
+    "category": "Testing",
+    "description": "UI testing",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "facebook/docusaurus",
+    "category": "Documentation",
+    "description": "Documentation websites",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "mkdocs/mkdocs",
+    "category": "Documentation",
+    "description": "Documentation builder",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "vuejs/vitepress",
+    "category": "Documentation",
+    "description": "Documentation generator",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "swagger-api/swagger-editor",
+    "category": "Documentation",
+    "description": "API documentation editor",
+    "demo": "https://editor.swagger.io/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "docsifyjs/docsify",
+    "category": "Documentation",
+    "description": "Documentation site generator",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "EbookFoundation/free-programming-books",
+    "category": "Learning",
+    "description": "Learning resources",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "freeCodeCamp/freeCodeCamp",
+    "category": "Learning",
+    "description": "Coding curriculum",
+    "demo": "https://www.freecodecamp.org/learn/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "TheAlgorithms/Python",
+    "category": "Learning",
+    "description": "Algorithm examples",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "TheAlgorithms/JavaScript",
+    "category": "Learning",
+    "description": "Algorithm examples",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "practical-tutorials/project-based-learning",
+    "category": "Learning",
+    "description": "Project-based tutorials",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "donnemartin/system-design-primer",
+    "category": "Learning",
+    "description": "System design learning",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "vinta/awesome-python",
+    "category": "Learning",
+    "description": "Python resource collection",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "awesome-selfhosted/awesome-selfhosted",
+    "category": "Learning",
+    "description": "Self-hostable software index",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "d3/d3",
+    "category": "Data",
+    "description": "Data visualization",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "chartjs/Chart.js",
+    "category": "Data",
+    "description": "Charts",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "apache/echarts",
+    "category": "Data",
+    "description": "Charts",
+    "demo": "https://echarts.apache.org/examples/en/index.html",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "vega/vega-lite",
+    "category": "Data",
+    "description": "Visualization grammar",
+    "demo": "https://vega.github.io/editor/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "plotly/plotly.js",
+    "category": "Data",
+    "description": "Interactive charts",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "flutter/flutter",
+    "category": "Mobile",
+    "description": "Mobile UI framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "facebook/react-native",
+    "category": "Mobile",
+    "description": "Mobile UI framework",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "ionic-team/ionic-framework",
+    "category": "Mobile",
+    "description": "Mobile web UI",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "vitejs/vite",
+    "category": "Build",
+    "description": "Frontend build tool",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "webpack/webpack",
+    "category": "Build",
+    "description": "Module bundler",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "rollup/rollup",
+    "category": "Build",
+    "description": "Module bundler",
+    "demo": "https://rollupjs.org/repl/",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "evanw/esbuild",
+    "category": "Build",
+    "description": "Build tool",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "parcel-bundler/parcel",
+    "category": "Build",
+    "description": "Web build tool",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "microsoft/monaco-editor",
+    "category": "Editors",
+    "description": "Code editor component",
+    "demo": "https://microsoft.github.io/monaco-editor/playground.html",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "codemirror/dev",
+    "category": "Editors",
+    "description": "Browser editor development",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "ajaxorg/ace",
+    "category": "Editors",
+    "description": "Code editor",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "dequelabs/axe-core",
+    "category": "Accessibility",
+    "description": "Accessibility testing",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "GoogleChrome/lighthouse",
+    "category": "Accessibility",
+    "description": "Website quality audits",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "svgdotjs/svg.js",
+    "category": "Graphics",
+    "description": "SVG library",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "paperjs/paper.js",
+    "category": "Graphics",
+    "description": "Vector graphics",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "fabricjs/fabric.js",
+    "category": "Graphics",
+    "description": "Canvas library",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "startbootstrap/startbootstrap-creative",
+    "category": "Templates",
+    "description": "Website template",
+    "demo": "",
+    "license": "Check upstream",
+    "source": "Selected reference; not a code audit"
+  },
+  {
+    "name": "usebruno/bruno",
+    "category": "Utilities",
+    "description": "Developer reference \u2014 Utilities",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "DevToys-app/DevToys",
+    "category": "Utilities",
+    "description": "Developer reference \u2014 Utilities",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "liriliri/eruda",
+    "category": "Utilities",
+    "description": "Developer reference \u2014 Utilities",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "yamadashy/repomix",
+    "category": "Utilities",
+    "description": "Developer reference \u2014 Utilities",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "public-api-lists/public-api-lists",
+    "category": "Utilities",
+    "description": "Developer reference \u2014 Utilities",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "iib0011/omni-tools",
+    "category": "Utilities",
+    "description": "Developer reference \u2014 Utilities",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "react/react",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "vuejs/vue",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "typicode/json-server",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "thedaviddias/Front-End-Checklist",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "expo/expo",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "LeCoupa/awesome-cheatsheets",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "thedaviddias/Front-End-Performance-Checklist",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "The-Cool-Coders/Project-Ideas-And-Resources",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "zauberzeug/nicegui",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "marko-js/marko",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "markmead/hyperui",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "tachyons-css/tachyons",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "NG-ZORRO/ng-zorro-antd",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "marmelab/gremlins.js",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "imba/imba",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "refinedev/refine",
+    "category": "Frontend",
+    "description": "Developer reference \u2014 Frontend",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "storybookjs/storybook",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "meta/docusaurus",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "charlax/professional-programming",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "chubin/cheat.sh",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "squidfunk/mkdocs-material",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "BookStackApp/BookStack",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "gollum/gollum",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "pandao/editor.md",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "cheat/cheat",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "styleguidist/react-styleguidist",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "withastro/starlight",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "matheusfelipeog/beautiful-docs",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "just-the-docs/just-the-docs",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "markdoc/markdoc",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "RichardLitt/standard-readme",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "zensical/zensical",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "microsoft/tsdoc",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "terraform-docs/terraform-docs",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "nikolaydubina/go-recipes",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "danielgtaylor/huma",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "dotnet/docfx",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "algolia/docsearch",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "assemble/assemble",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "compodoc/compodoc",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "alex-shpak/hugo-book",
+    "category": "Documentation",
+    "description": "Developer reference \u2014 Documentation",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "pixijs/pixijs",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "microsoft/Data-Science-For-Beginners",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "academic/awesome-datascience",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "plotly/dash",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "airbnb/visx",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "visgl/deck.gl",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "oxnr/awesome-bigdata",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "antvis/G6",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "jacomyal/sigma.js",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "keplergl/kepler.gl",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "leeoniya/uPlot",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "c3js/c3",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "uber/react-vis",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "antvis/F2",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "jwilber/roughViz",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "microsoft/SandDance",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "evidence-dev/evidence",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "reactchartjs/react-chartjs-2",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "ScottPlot/ScottPlot",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "vasturiano/3d-force-graph",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "ChartsCSS/charts.css",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "pa7/heatmap.js",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "AhmadHassan-BTed/Jantt",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "alandefreitas/matplotplusplus",
+    "category": "Data",
+    "description": "Developer reference \u2014 Data",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "cypress-io/cypress",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "stretchr/testify",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "goldbergyoni/javascript-testing-best-practices",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "quii/learn-go-with-tests",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mochajs/mocha",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "avajs/ava",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "enzymejs/enzyme",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "joke2k/faker",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "jasmine/jasmine",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mockito/mockito",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "phpstan/phpstan",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "chromedp/chromedp",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "Shopify/toxiproxy",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "wix/Detox",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "nightwatchjs/nightwatch",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "pestphp/pest",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "onsi/ginkgo",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "karatelabs/karate",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "testcontainers/testcontainers-java",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "react-cosmos/react-cosmos",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "thoughtbot/factory_bot",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "go-rod/rod",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "kulshekhar/ts-jest",
+    "category": "Testing",
+    "description": "Developer reference \u2014 Testing",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/transformers",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "vllm-project/vllm",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mlabonne/llm-course",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "unslothai/unsloth",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "hiyouga/LlamaFactory",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mem0ai/mem0",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "milvus-io/milvus",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "ray-project/ray",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "google/langextract",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "sgl-project/sglang",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "QwenLM/qwen-code",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "HandsOnLLM/Hands-On-Large-Language-Models",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "deepset-ai/haystack",
+    "category": "AI",
+    "description": "Developer reference \u2014 AI",
+    "license": "Check upstream",
+    "source": "GitHub repository search; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/transformers.js",
+    "category": "AI",
+    "description": "Browser inference runtime",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mlc-ai/web-llm",
+    "category": "AI",
+    "description": "WebGPU inference runtime",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mlc-ai/mlc-llm",
+    "category": "AI",
+    "description": "Model compilation and deployment",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "ggml-org/llama.cpp",
+    "category": "AI",
+    "description": "Local model inference",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "ollama/ollama",
+    "category": "AI",
+    "description": "Local model server",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "Mozilla-Ocho/llamafile",
+    "category": "AI",
+    "description": "Portable inference runtime",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "open-webui/open-webui",
+    "category": "AI",
+    "description": "Self-hosted chat UI",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "microsoft/onnxruntime",
+    "category": "AI",
+    "description": "ONNX inference runtime",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/tokenizers",
+    "category": "AI",
+    "description": "Text tokenization",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/optimum",
+    "category": "AI",
+    "description": "Model optimization",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "pytorch/pytorch",
+    "category": "AI",
+    "description": "Machine learning framework",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "tensorflow/tensorflow",
+    "category": "AI",
+    "description": "Machine learning framework",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/datasets",
+    "category": "AI",
+    "description": "Dataset toolkit",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/accelerate",
+    "category": "AI",
+    "description": "Training and inference tooling",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/peft",
+    "category": "AI",
+    "description": "Parameter-efficient model adaptation",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/safetensors",
+    "category": "AI",
+    "description": "Tensor serialization",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "gradio-app/gradio",
+    "category": "AI",
+    "description": "ML interface toolkit",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "streamlit/streamlit",
+    "category": "AI",
+    "description": "Data app framework",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "langchain-ai/langchain",
+    "category": "AI",
+    "description": "LLM application framework",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "run-llama/llama_index",
+    "category": "AI",
+    "description": "Data and LLM framework",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "QwenLM/Qwen2.5",
+    "category": "AI",
+    "description": "Qwen model family",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "microsoft/Phi-3CookBook",
+    "category": "AI",
+    "description": "Phi model examples",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "huggingface/smol-course",
+    "category": "AI",
+    "description": "Small model learning",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "google-deepmind/gemma",
+    "category": "AI",
+    "description": "Gemma model library",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mistralai/mistral-inference",
+    "category": "AI",
+    "description": "Mistral inference",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "deepseek-ai/DeepSeek-R1",
+    "category": "AI",
+    "description": "Reasoning model research",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "kritagyadubey/awesome-tools",
+    "category": "Learning",
+    "description": "Curated free tools directory",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "yeaight7/awesome-ai-devtools",
+    "category": "Learning",
+    "description": "AI developer tools directory",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "awesome-ai-tools/curated-local-ai",
+    "category": "Learning",
+    "description": "Local AI tools directory",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "samimamdoh/awesome-online-tools",
+    "category": "Learning",
+    "description": "Online tools directory",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "abdessamadbettal/awesome-free-online-tools",
+    "category": "Learning",
+    "description": "Free online tools directory",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "pyodide/pyodide",
+    "category": "Backend",
+    "description": "Python in WebAssembly",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "denoland/deno",
+    "category": "Backend",
+    "description": "JavaScript runtime",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "oven-sh/bun",
+    "category": "Backend",
+    "description": "JavaScript runtime",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "nodejs/node",
+    "category": "Backend",
+    "description": "Node.js runtime",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "rust-lang/rust",
+    "category": "Backend",
+    "description": "Rust compiler",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "golang/go",
+    "category": "Backend",
+    "description": "Go runtime and compiler",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "python/cpython",
+    "category": "Backend",
+    "description": "Python runtime",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "encode/httpx",
+    "category": "Backend",
+    "description": "HTTP client",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "psf/requests",
+    "category": "Backend",
+    "description": "HTTP client",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "redis/redis",
+    "category": "Database",
+    "description": "Redis server",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mongodb/mongo",
+    "category": "Database",
+    "description": "MongoDB server",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "postgres/postgres",
+    "category": "Database",
+    "description": "PostgreSQL server",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "sql-js/sql.js",
+    "category": "Database",
+    "description": "SQLite in WebAssembly",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "tursodatabase/libsql",
+    "category": "Database",
+    "description": "SQLite-compatible database",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "devdocs/devdocs",
+    "category": "Utilities",
+    "description": "API documentation browser",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "gchq/CyberChef",
+    "category": "Utilities",
+    "description": "Data transformation tools",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "sindresorhus/awesome-nodejs",
+    "category": "Utilities",
+    "description": "Node.js resources",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "sindresorhus/awesome-npm",
+    "category": "Utilities",
+    "description": "npm resources",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "jashkenas/underscore",
+    "category": "Utilities",
+    "description": "JavaScript utilities",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "lodash/lodash",
+    "category": "Utilities",
+    "description": "JavaScript utilities",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "date-fns/date-fns",
+    "category": "Utilities",
+    "description": "Date utilities",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "markedjs/marked",
+    "category": "Utilities",
+    "description": "Markdown parser",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "markdown-it/markdown-it",
+    "category": "Utilities",
+    "description": "Markdown parser",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "jszip/jszip",
+    "category": "Utilities",
+    "description": "ZIP library",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "SheetJS/sheetjs",
+    "category": "Utilities",
+    "description": "Spreadsheet tooling",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "mozilla/pdf.js",
+    "category": "Utilities",
+    "description": "PDF rendering",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "Hopding/pdf-lib",
+    "category": "Utilities",
+    "description": "PDF editing library",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "eligrey/FileSaver.js",
+    "category": "Utilities",
+    "description": "Browser file saving",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  },
+  {
+    "name": "eligrey/canvas-toBlob.js",
+    "category": "Utilities",
+    "description": "Canvas utilities",
+    "license": "Check upstream",
+    "source": "Selected upstream reference; not installed or audited",
+    "demo": ""
+  }
+]

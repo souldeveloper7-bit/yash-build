@@ -1,0 +1,35 @@
+import {redis,body,userAuth,safeRequest,limited,getConfig,log} from './_lib.js';
+import {owned,validName,activeKey,entries,history,publish} from '../lib/projects.js';
+import {getAdvanced,writeAdvanced,publicAdvanced,privacyFields,viewerList,verifyToken,randomToken,digest,scopes,validRepo,grantAccess,cookieName} from '../lib/advanced.js';
+import {makeZip,readZip,packFile,unpackFile,MIME} from '../lib/archive.js';
+import {remoteZip} from './sites.js';
+import {analytics} from '../lib/extras.js';
+import {r2Configured,r2Request} from '../lib/r2.js';
+const aiConfigured=()=>/^[a-f0-9]{32}$/i.test(process.env.CF_AI_ACCOUNT_ID||'')&&Boolean(process.env.CF_AI_TOKEN)&&/^@cf\/[a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+$/.test(process.env.CF_AI_MODEL||'');
+async function budget(key,max){return Number(await redis.eval("local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],3600) end; return n",['budget:'+key],[]))>max;}
+const fail=(r,s,error)=>r.status(s).json({error});
+export default async function handler(req,res){
+ if(!safeRequest(req,res))return;
+ try{
+ const n=String(req.query.name||''),action=String(req.query.action||''),b=body(req);if(!validName(n))return fail(res,400,'Invalid project name');
+ const s=await redis.hgetall(`site:${n}`);if(!s)return fail(res,404,'Project unavailable');const a=await getAdvanced(n,s);
+ if(action==='unlock'&&req.method==='POST'){if(String(s.disabled)==='1'||String(s.paused)==='1')return fail(res,403,'Project unavailable');if(await limited(req,'unlock',8,900)||await limited(req,'unlock-'+n,12,900))return fail(res,429,'Try later');let token;try{token=await grantAccess(n,s,a,b.password)}catch{return fail(res,401,'Incorrect password')}res.setHeader('Set-Cookie',`${cookieName(n)}=${token}; HttpOnly; Secure; SameSite=None; Path=/s/${n}; Max-Age=28800`);return res.json({ok:true});}
+ const u=await userAuth(req);const isOwner=u===s.owner;const bearer=String(req.headers.authorization||'').match(/^Bearer ([a-f0-9]{64})$/)?.[1];const scope=action==='status'?'status':action==='auto-deploy'?'deploy':action==='cloud-backup'?'backup':'';
+ const machine=Boolean(scope&&verifyToken(a,scope,bearer));if(machine&&String(await redis.hget(`user:${s.owner}`,'banned'))!=='0')return fail(res,403,'Account unavailable');
+ if(action==='shared'&&req.method==='GET'){if(!u||(!isOwner&&!(Array.isArray(a.viewers)&&a.viewers.includes(u))))return fail(res,403,'Access denied');return res.json({name:n,files:Number(s.files)||0,size:Number(s.size)||0,views:Number(s.visits)||0,history:await history(n),analytics:await analytics(n,s)});}
+ if(!isOwner&&!machine)return fail(res,403,'Access denied');if(await limited(req,'advanced',60,3600))return fail(res,429,'Rate limit reached');
+ if(req.method==='GET'&&action==='settings'&&isOwner)return res.json({...publicAdvanced(a),r2:r2Configured(),ai:aiConfigured()});
+ if(req.method==='GET'&&action==='status')return res.json({name:n,active:s.active||null,updated:s.updated||s.created,paused:String(s.paused)==='1',disabled:String(s.disabled)==='1',private:String(a.private)==='1',files:Number(s.files)||0,indexPresent:Boolean(await redis.hget(activeKey(n,s),'index.html')),checkedAt:Date.now()});
+ if(req.method!=='POST')return fail(res,405,'Method not allowed');const cfg=await getConfig();if(cfg.maintenance)return fail(res,503,'Maintenance');
+ if(action==='ai'&&isOwner){if(!aiConfigured())return fail(res,503,'AI is not configured');if(await budget('ai:'+s.owner,5)||await budget('ai:all',30))return fail(res,429,'AI request limit reached');if(typeof b.prompt!=='string'||!b.prompt.trim()||b.prompt.length>4000)return fail(res,400,'Prompt must be 1–4000 characters');const r=await fetch('https://api.cloudflare.com/client/v4/accounts/'+process.env.CF_AI_ACCOUNT_ID+'/ai/run/'+process.env.CF_AI_MODEL,{method:'POST',headers:{Authorization:'Bearer '+process.env.CF_AI_TOKEN,'Content-Type':'application/json'},body:JSON.stringify({messages:[{role:'system',content:'Assist with safe static HTML CSS JS projects. Return code or explanations only; no phishing, credential collection, malware or harmful scripts. Never request secrets.'},{role:'user',content:b.prompt}],max_tokens:1200}),redirect:'error',signal:AbortSignal.timeout(20000)});const j=await r.json();if(!r.ok||!j.success||typeof j.result?.response!=='string')return fail(res,502,'AI provider unavailable or incompatible model');return res.json({text:j.result.response.slice(0,24000)});}
+ if(action==='privacy'&&isOwner){await writeAdvanced(n,s,privacyFields(b.enabled,b.password,a));return res.json({ok:true});}
+ if(action==='team'&&isOwner){const viewers=viewerList(b.viewers,s.owner);for(const v of viewers)if(String(await redis.hget(`user:${v}`,'banned'))!=='0')return fail(res,400,'Viewer account unavailable: '+v);await writeAdvanced(n,s,{viewers:JSON.stringify(viewers)});return res.json({ok:true});}
+ if(action==='source'&&isOwner){if(typeof b.repo!=='string'||typeof b.ref!=='string'||!validRepo(b.repo,b.ref))return fail(res,400,'Invalid repository or ref');await writeAdvanced(n,s,{repo:b.repo,ref:b.ref,token_deploy:''});return res.json({ok:true});}
+ if(action==='token'&&isOwner){if(!scopes.includes(b.scope)||typeof b.revoke!=='boolean')return fail(res,400,'Invalid scope');if(b.scope==='deploy'&&!b.revoke&&!a.repo)return fail(res,400,'Configure repository first');const token=b.revoke?'':randomToken();await writeAdvanced(n,s,{['token_'+b.scope]:token?digest(token):''});return res.json({ok:true,token});}
+ if(action==='auto-deploy'){if(!a.repo||!validRepo(a.repo,a.ref))return fail(res,400,'Configure source first');if(String(s.disabled)==='1')return fail(res,403,'Project disabled');if(await limited(req,'deploy-'+n,8,3600))return fail(res,429,'Deployment limit reached');const zip=await remoteZip(a.repo,a.ref,cfg.maxZipMB*1024*1024);const files=new Map();for(const [p,d] of readZip(zip,cfg.maxFiles))if(MIME[p.split('.').pop().toLowerCase()])files.set(p,packFile(p,d));const d=await publish(n,s.owner,s,files,cfg.maxSites,'github-sync');await log('site',`${n} GitHub sync`);return res.json({ok:true,...d});}
+ if(action==='cloud-backup'||(action==='cloud-restore'&&isOwner)){if(!r2Configured())return fail(res,503,'Configure private R2 bucket first');if(await limited(req,'cloud-'+n,6,3600))return fail(res,429,'Backup rate limit reached');const key=`genius/${n}/${s.created}/latest.zip`;
+ if(action==='cloud-backup'){const zip=makeZip((await entries(activeKey(n,s))).map(([p,v])=>[p,unpackFile(v)]));if(zip.length>9*1024*1024)throw Error('Backup too large');await r2Request('PUT',key,zip);await writeAdvanced(n,s,{backup:JSON.stringify({at:Date.now(),bytes:zip.length})});return res.json({ok:true,bytes:zip.length});}
+ const zip=await r2Request('GET',key);const files=new Map();for(const [p,d] of readZip(zip,cfg.maxFiles))files.set(p,packFile(p,d));const d=await publish(n,s.owner,s,files,cfg.maxSites,'cloud-restore');return res.json({ok:true,...d});}
+ return fail(res,400,'Unknown action');
+ }catch(e){return fail(res,400,/Redis|fetch failed/i.test(e.message)?'Cloud service unavailable':String(e.message||'Request failed').slice(0,160));}
+}

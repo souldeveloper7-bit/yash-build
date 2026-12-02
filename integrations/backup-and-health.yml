@@ -1,0 +1,29 @@
+# Copy to a repository you control as .github/workflows/yash-build-backup.yml.
+name: YASH BUILD scheduled backup and health
+on:
+  schedule:
+    - cron: '37 1 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: yash-build-backup
+  cancel-in-progress: false
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check project status
+        env:
+          URL: ${{ vars.YASH_BUILD_STATUS_URL }}
+          KEY: ${{ secrets.YASH_BUILD_STATUS_KEY }}
+        run: |
+          case "$URL" in https://*) ;; *) exit 1;; esac
+          curl --fail --silent --show-error --max-time 60 -H "Authorization: Bearer $KEY" "$URL" | jq -e '.indexPresent == true and .paused == false and .disabled == false'
+      - name: Back up to configured R2 bucket
+        env:
+          URL: ${{ vars.YASH_BUILD_BACKUP_URL }}
+          KEY: ${{ secrets.YASH_BUILD_BACKUP_KEY }}
+        run: |
+          case "$URL" in https://*) ;; *) exit 1;; esac
+          curl --fail --silent --show-error --max-time 90 -X POST -H "Authorization: Bearer $KEY" -H 'Content-Type: application/json' --data '{}' "$URL"

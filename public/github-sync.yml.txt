@@ -1,0 +1,22 @@
+# Copy into the static source repository at .github/workflows/yash-build-sync.yml.
+name: YASH BUILD sync
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: yash-build-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Request deployment from configured public repository
+        env:
+          URL: ${{ vars.YASH_BUILD_DEPLOY_URL }}
+          KEY: ${{ secrets.YASH_BUILD_DEPLOY_KEY }}
+        run: |
+          case "$URL" in https://*) ;; *) exit 1;; esac
+          curl --fail --silent --show-error --max-time 90 -X POST -H "Authorization: Bearer $KEY" -H 'Content-Type: application/json' --data '{}' "$URL"

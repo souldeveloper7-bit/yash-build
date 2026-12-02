@@ -1,0 +1,350 @@
+
+> yash-build@11.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: private password hashed, short rejected, disable and change rotate epoch
+ok 1 - private password hashed, short rejected, disable and change rotate epoch
+  ---
+  duration_ms: 112.159931
+  type: 'test'
+  ...
+# Subtest: advanced public data never exposes tokens or password hashes
+ok 2 - advanced public data never exposes tokens or password hashes
+  ---
+  duration_ms: 0.786327
+  type: 'test'
+  ...
+# Subtest: viewer input validates, deduplicates and excludes owner
+ok 3 - viewer input validates, deduplicates and excludes owner
+  ---
+  duration_ms: 0.501798
+  type: 'test'
+  ...
+# Subtest: bearer tokens are random and restricted to declared scope
+ok 4 - bearer tokens are random and restricted to declared scope
+  ---
+  duration_ms: 0.934086
+  type: 'test'
+  ...
+# Subtest: grant expires and is keyed by project generation and privacy epoch
+ok 5 - grant expires and is keyed by project generation and privacy epoch
+  ---
+  duration_ms: 175.796538
+  type: 'test'
+  ...
+# Subtest: advanced setting mutation checks owner, account, and generation
+ok 6 - advanced setting mutation checks owner, account, and generation
+  ---
+  duration_ms: 0.523775
+  type: 'test'
+  ...
+# Subtest: private HTML and assets denied before file reads
+ok 7 - private HTML and assets denied before file reads
+  ---
+  duration_ms: 1.270737
+  type: 'test'
+  ...
+# Subtest: valid private grant serves static file under sandbox
+ok 8 - valid private grant serves static file under sandbox
+  ---
+  duration_ms: 1.079018
+  type: 'test'
+  ...
+# Subtest: anonymous advanced settings and backup calls are denied
+ok 9 - anonymous advanced settings and backup calls are denied
+  ---
+  duration_ms: 1.538862
+  type: 'test'
+  ...
+# Subtest: repository source rejects traversal and untrusted host names
+ok 10 - repository source rejects traversal and untrusted host names
+  ---
+  duration_ms: 0.646587
+  type: 'test'
+  ...
+# Subtest: R2 signing fixes origin and region, limits object paths, never exposes secret in headers
+ok 11 - R2 signing fixes origin and region, limits object paths, never exposes secret in headers
+  ---
+  duration_ms: 2.816737
+  type: 'test'
+  ...
+# Subtest: unlock page posts only to fixed project endpoint
+ok 12 - unlock page posts only to fixed project endpoint
+  ---
+  duration_ms: 0.107543
+  type: 'test'
+  ...
+# Subtest: five allowlisted models and eight task modes
+ok 13 - five allowlisted models and eight task modes
+  ---
+  duration_ms: 1.760531
+  type: 'test'
+  ...
+# Subtest: request validation and bounds
+ok 14 - request validation and bounds
+  ---
+  duration_ms: 0.900522
+  type: 'test'
+  ...
+# Subtest: bounded chat context excludes arbitrary roles
+ok 15 - bounded chat context excludes arbitrary roles
+  ---
+  duration_ms: 0.384308
+  type: 'test'
+  ...
+# Subtest: parse chat output and reject missing response
+ok 16 - parse chat output and reject missing response
+  ---
+  duration_ms: 0.418465
+  type: 'test'
+  ...
+# Subtest: expanded catalog, uniqueness and AI category
+ok 17 - expanded catalog, uniqueness and AI category
+  ---
+  duration_ms: 3.924241
+  type: 'test'
+  ...
+# Subtest: studio inputs, worker and headers are wired
+ok 18 - studio inputs, worker and headers are wired
+  ---
+  duration_ms: 0.842491
+  type: 'test'
+  ...
+# Subtest: new local tools format text and bytes
+ok 19 - new local tools format text and bytes
+  ---
+  duration_ms: 1.961038
+  type: 'test'
+  ...
+# Subtest: new local tools parse URLs, dates and JSON
+ok 20 - new local tools parse URLs, dates and JSON
+  ---
+  duration_ms: 1.351563
+  type: 'test'
+  ...
+# Subtest: ZIP roundtrip and nested directory
+ok 21 - ZIP roundtrip and nested directory
+  ---
+  duration_ms: 3.887096
+  type: 'test'
+  ...
+# Subtest: ZIP wrapper folder stripped
+ok 22 - ZIP wrapper folder stripped
+  ---
+  duration_ms: 0.475266
+  type: 'test'
+  ...
+# Subtest: CRC-32 known vector
+ok 23 - CRC-32 known vector
+  ---
+  duration_ms: 0.294942
+  type: 'test'
+  ...
+# Subtest: ZIP corrupted payload rejected
+ok 24 - ZIP corrupted payload rejected
+  ---
+  duration_ms: 0.578016
+  type: 'test'
+  ...
+# Subtest: ZIP truncated and non ZIP rejected
+ok 25 - ZIP truncated and non ZIP rejected
+  ---
+  duration_ms: 0.532103
+  type: 'test'
+  ...
+# Subtest: ZIP oversized file rejected
+ok 26 - ZIP oversized file rejected
+  ---
+  duration_ms: 16.237202
+  type: 'test'
+  ...
+# Subtest: ZIP duplicate paths rejected
+ok 27 - ZIP duplicate paths rejected
+  ---
+  duration_ms: 1.06647
+  type: 'test'
+  ...
+# Subtest: ZIP file count enforced
+ok 28 - ZIP file count enforced
+  ---
+  duration_ms: 1.116138
+  type: 'test'
+  ...
+# Subtest: unsafe paths and server executable extensions rejected
+ok 29 - unsafe paths and server executable extensions rejected
+  ---
+  duration_ms: 1.156613
+  type: 'test'
+  ...
+# Subtest: project names
+ok 30 - project names
+  ---
+  duration_ms: 0.992753
+  type: 'test'
+  ...
+# Subtest: password hashing and verification
+ok 31 - password hashing and verification
+  ---
+  duration_ms: 179.924158
+  type: 'test'
+  ...
+# Subtest: session signature, expiration, role and tampering
+ok 32 - session signature, expiration, role and tampering
+  ---
+  duration_ms: 1.535213
+  type: 'test'
+  ...
+# Subtest: cross-origin mutations denied
+ok 33 - cross-origin mutations denied
+  ---
+  duration_ms: 0.393908
+  type: 'test'
+  ...
+# Subtest: raw buffer limit enforced
+ok 34 - raw buffer limit enforced
+  ---
+  duration_ms: 0.421141
+  type: 'test'
+  ...
+# Subtest: REST adapter encodes objects and decodes pipeline values
+ok 35 - REST adapter encodes objects and decodes pipeline values
+  ---
+  duration_ms: 1.293367
+  type: 'test'
+  ...
+# Subtest: publish stages data before atomic pointer change
+ok 36 - publish stages data before atomic pointer change
+  ---
+  duration_ms: 0.731926
+  type: 'test'
+  ...
+# Subtest: failed staged write never invokes commit
+ok 37 - failed staged write never invokes commit
+  ---
+  duration_ms: 0.32913
+  type: 'test'
+  ...
+# Subtest: settings validate booleans and notes length
+ok 38 - settings validate booleans and notes length
+  ---
+  duration_ms: 3.155454
+  type: 'test'
+  ...
+# Subtest: settings atomic update protects owner, generation and banned user
+ok 39 - settings atomic update protects owner, generation and banned user
+  ---
+  duration_ms: 1.171828
+  type: 'test'
+  ...
+# Subtest: view count scoped to generation and expires after 14 days
+ok 40 - view count scoped to generation and expires after 14 days
+  ---
+  duration_ms: 1.372839
+  type: 'test'
+  ...
+# Subtest: seven daily counters include zeroes and distinct project generations
+ok 41 - seven daily counters include zeroes and distinct project generations
+  ---
+  duration_ms: 0.624689
+  type: 'test'
+  ...
+# Subtest: clone refuses other owners before file reads
+ok 42 - clone refuses other owners before file reads
+  ---
+  duration_ms: 0.535743
+  type: 'test'
+  ...
+# Subtest: clone copies packed files and enforces file limit
+ok 43 - clone copies packed files and enforces file limit
+  ---
+  duration_ms: 1.322472
+  type: 'test'
+  ...
+# Subtest: revision download rejects arbitrary and expired revisions
+ok 44 - revision download rejects arbitrary and expired revisions
+  ---
+  duration_ms: 1.209434
+  type: 'test'
+  ...
+# Subtest: SPA fallback applies only to opted-in extensionless paths
+ok 45 - SPA fallback applies only to opted-in extensionless paths
+  ---
+  duration_ms: 0.180947
+  type: 'test'
+  ...
+# Subtest: admin disable takes precedence over owner pause
+ok 46 - admin disable takes precedence over owner pause
+  ---
+  duration_ms: 1.071743
+  type: 'test'
+  ...
+# Subtest: paused website returns 503
+ok 47 - paused website returns 503
+  ---
+  duration_ms: 0.810588
+  type: 'test'
+  ...
+# Subtest: SPA route serves index while preserving sandbox
+ok 48 - SPA route serves index while preserving sandbox
+  ---
+  duration_ms: 1.278175
+  type: 'test'
+  ...
+# Subtest: backup ZIP compresses repetitive files and roundtrips
+ok 49 - backup ZIP compresses repetitive files and roundtrips
+  ---
+  duration_ms: 12.325195
+  type: 'test'
+  ...
+# Subtest: search pagination and allowlisted topics
+ok 50 - search pagination and allowlisted topics
+  ---
+  duration_ms: 4.092507
+  type: 'test'
+  ...
+# Subtest: repository name rejects paths and schemes
+ok 51 - repository name rejects paths and schemes
+  ---
+  duration_ms: 0.855518
+  type: 'test'
+  ...
+# Subtest: metadata requires recognized license and active public repo
+ok 52 - metadata requires recognized license and active public repo
+  ---
+  duration_ms: 0.700367
+  type: 'test'
+  ...
+# Subtest: dedup and 5000+ capacity
+ok 53 - dedup and 5000+ capacity
+  ---
+  duration_ms: 32.252622
+  type: 'test'
+  ...
+# Subtest: seed has unique valid names and https demos
+ok 54 - seed has unique valid names and https demos
+  ---
+  duration_ms: 2.070761
+  type: 'test'
+  ...
+# Subtest: JSON and base64 tools
+ok 55 - JSON and base64 tools
+  ---
+  duration_ms: 1.167994
+  type: 'test'
+  ...
+# Subtest: text tools and input bounds
+ok 56 - text tools and input bounds
+  ---
+  duration_ms: 0.783624
+  type: 'test'
+  ...
+1..56
+# tests 56
+# suites 0
+# pass 56
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 428.242947

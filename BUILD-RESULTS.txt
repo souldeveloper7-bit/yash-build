@@ -1,0 +1,5 @@
+
+> yash-build@11.0.0 build
+> node scripts/check.mjs
+
+Syntax checked 29 scripts + Vercel JSON
